@@ -1,0 +1,11 @@
+Feature: User login on the demo web app
+
+The application shows a login page at /login. Users must enter email and password.
+On success they are redirected to /dashboard and see a welcome message with their name.
+On failure they see an error toast "Invalid credentials".
+There is a "Forgot password?" link that goes to /reset-password.
+
+Acceptance criteria:
+- Email field is required; show validation if empty on submit.
+- Password must be at least 8 characters.
+- Lock account after 5 failed attempts in 15 minutes (show message "Too many attempts").
